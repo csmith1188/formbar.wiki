@@ -12,6 +12,8 @@ formbot.py and bot_ir.py both require you to install a few modules to run. Likel
 ### formbot.py
 pip install requests
 
+This file will run however it does not output anything to the command line. The code appears to be logging in to something however no users appear on the userlist. 
+
 ### bot_ir.py
 pip install ir
 Requires "RPi" module for gpio. pip install RPi does not install anything. 
