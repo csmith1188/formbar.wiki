@@ -17,3 +17,5 @@ This file will run however it does not output anything to the command line. The 
 ### bot_ir.py
 pip install ir
 Requires "RPi" module for gpio. pip install RPi does not install anything. 
+
+Without the module, this will not run. 
