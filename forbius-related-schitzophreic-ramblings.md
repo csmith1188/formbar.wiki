@@ -10,12 +10,12 @@ This is the documentation page for the Forbius bot on the Formbar. For now it wi
 # Modules
 `formbot.py` and `bot_ir.py` both require you to install a few modules to run. Likely a batch file will be created later that automatically installs them...
 
-### formbot.py
+## formbot.py
 `pip install requests`
 
-This file will run however it does not output anything to the command line. The code appears to be logging in to something however no users appear on the userlist. 
+This file will run however it does not output anything to the command line. The code appears to be logging in to something however no users appear on the userlist.
 
-### bot_ir.py
+## bot_ir.py
 `pip install ir`
 Requires "RPi" module for gpio. pip install RPi does not install anything. 
 
