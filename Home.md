@@ -62,6 +62,28 @@ Shows a virtual on-screen version of the LED light bar. Shows the Thumbspanel an
 
 .
 
+**Teacher:**
+
+- Teacher Controls (/controlpanel)
+
+.
+
+- User Accounts (/users)
+
+.
+
+- Lesson (/lesson)
+
+Unavailable
+
+- Help Tickets (/needshelp)
+
+.
+
+- API Debug (/debug)
+
+.
+
 ## Setup
 
 ## Usage
