@@ -13,7 +13,7 @@ This is the documentation page for the Forbius bot on the Formbar. For now it wi
 ## formbot.py
 `pip install requests`
 
-Within this file, there is a class named `FormBot`. You need to create an object that uses this class, with a username and a password in order for anything to happen. `objName = FormBot('botname', 'botpassword')
+Within this file, there is a class named `FormBot`. You need to create an object that uses this class, with a username and a password in order for anything to happen. `objName = FormBot('botname', 'botpassword')`
 
 Once you run this, currently, the formbar will vomit errors because it has an issue with usertypes. 
 
