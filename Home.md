@@ -12,11 +12,16 @@ The thumbs option gives students three different responses to the teacher's ques
 
 - Chat (/chat)
 
+.
 - Help! (/help)
 
+.
 - Request Bathroom Break (/break)
 
+.
 - What Are We Doing? (/wawd)
+
+.
 
 **Formbar:**
 - Background Music (/bgm)
