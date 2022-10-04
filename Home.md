@@ -7,18 +7,30 @@ Formbar is a classroom management tool that allows students rich and automated i
 
 The Thumbspanel, as stated above, accesses a LED light bar or online virtual bar to display a set of multiple selections. Depending of which mode the teacher sets the Thumbspannel to, the students can submit three different types of responses.
 
-_Thumbs:_
-The thumbs option gives students three different responses to the teacher's question, Up, Down and Wiggle. Students are able to change or remove their choice at any time. This option only works while Thumbs mode is selected in the Control Panel.
+**_Thumbs:_**
+The thumbs option gives students three different responses to the teacher's question, Up, Down and Wiggle. Students are able to change or remove their choice at any time. _(This option only works while Thumbs mode is selected in the Teacher Control Panel.)_
+
+**_Letters:_**
+Similar to Thumbs, students can submit up to four different responses to a teacher's question using different letters, A, B, C and D. The different colors are represented by their respective colors in order, red, blue, yellow and green. _(This option only works while Letters mode is selected in the Teacher Control Panel.)_
+
+_**Essay:**_
+Using the Thumbspannel, students can submit a written respose to the teacher in a small textbox. After submitting, the teacher can view the responses made by students in the Teacher Control Panel. _(This option only works while Essay mode is selected in the Teacher Control Panel.)_
+
+**_Other:_**
+.
 
 - Chat (/chat)
 
 .
+
 - Help! (/help)
 
-.
+If students are having a problem with work, or they need assistance with something, they can write a response and submit it through the "Help" option. Once they have submitted their ticket, a sound will notify the teacher, and they can view the message through the Teacher Control Panel. The Help option can also be accessed through the Thumbspannel.
+
 - Request Bathroom Break (/break)
 
-.
+If students need to take a break to go to the bathroom, they can select the "Request Bathroom Break" option and request one from the teacher. After the teacher accepts it, student will be excluded until their break is ended by them or the teacher. While the student is excluded, the student will not be able to participate in surveys or use other features.
+
 - What Are We Doing? (/wawd)
 
 .
@@ -26,15 +38,27 @@ The thumbs option gives students three different responses to the teacher's ques
 **Formbar:**
 - Background Music (/bgm)
 
+.
+
 - Sound Effects (/sfx)
+
+.
 
 - Advanced Homepage (/advanced)
 
+.
+
 - Quick Panel (/quickpanel)
+
+.
 
 - Set Default Homepage (/setdefault)
 
+.
+
 - VirtualBar (/virtualbar)
+
+.
 
 ## Setup
 
