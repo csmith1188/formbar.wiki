@@ -17,7 +17,8 @@ Within this file, there is a class named `FormBot`. You need to create an object
 
 Once you run this, currently, the formbar will vomit errors because it has an issue with usertypes. 
 
-#276
+[error #276](https://github.com/csmith1188/formbar/issues/276)
+
 
 ## bot_ir.py
 `pip install ir`
