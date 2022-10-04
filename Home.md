@@ -25,11 +25,11 @@ The chat feature allows students to interact with each other through messages. T
 
 - Help! (/help)
 
-If students are having a problem with work, or they need assistance with something, they can write a response and submit it through the "Help" option. Once they have submitted their ticket, a sound will notify the teacher, and they can view the message through the Teacher Control Panel. The Help option can also be accessed through the Thumbspanel.
+If students are having a problem with work, or they need assistance with something, they can write a response and submit it through the "Help" option. Once they have submitted their ticket, a sound will notify the teacher, and they can view the message through the Teacher Control Panel. This option can also be accessed through the Thumbspanel.
 
 - Request Bathroom Break (/break)
 
-If students need to take a break to go to the bathroom, they can select the "Request Bathroom Break" option and request one from the teacher. After the teacher accepts it, student will be excluded until their break is ended by them or the teacher. While the student is excluded, the student will not be able to participate in surveys or use other features.
+If students need to take a break to go to the bathroom, they can select the "Request Bathroom Break" option and request one from the teacher. After the teacher accepts it, student will be excluded until their break is ended by them or the teacher. While the student is excluded, the student will not be able to participate in surveys or use other features. This option can also be accessed through the Thumbspanel.
 
 - What Are We Doing? (/wawd)
 
