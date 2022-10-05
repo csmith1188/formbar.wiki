@@ -8,14 +8,17 @@ Formbar is a classroom management tool that allows students rich and automated i
 The Thumbspanel, as stated above, accesses a LED light bar or online virtual bar to display a set of multiple selections. Depending of which mode the teacher sets the Thumbspanel to, the students can submit three different types of responses.
 
 **_Thumbs:_**
+
 The thumbs option gives students three different responses to the teacher's question, Up, Down and Wiggle. Students are able to change or remove their choice at any time.
 _(This option only works if Thumbs mode is selected in the Teacher Control Panel.)_
 
 **_Letters:_**
+
 Similar to Thumbs, students can submit up to four different responses to a teacher's question using different letters, A, B, C and D. The different colors are represented by their respective colors in order, red, blue, yellow and green.
 _(This option only works if Letters mode is selected in the Teacher Control Panel.)_
 
 _**Essay:**_
+
 Using the Thumbspanel, students can submit a written respose to the teacher in a small textbox. After submitting, the teacher can view the responses made by students in the Teacher Control Panel.
 _(This option only works if Essay mode is selected in the Teacher Control Panel.)_
 
