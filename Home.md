@@ -9,7 +9,7 @@ The Thumbspanel, as stated above, accesses a LED light bar or online virtual bar
 
 **_Thumbs:_**
 
-The thumbs option gives students three different responses to the teacher's question, Up, Down and Wiggle. Students are able to change or remove their choice at any time.
+The Thumbs option gives students three different responses to the teacher's question, Up, Down and Wiggle. Students are able to change or remove their choice at any time.
 _(This option only works if Thumbs mode is selected in the Teacher Control Panel.)_
 
 **_Letters:_**
@@ -24,24 +24,24 @@ _(This option only works if Essay mode is selected in the Teacher Control Panel.
 
 - Chat (/chat)
 
-The chat feature allows students to interact with each other through messages. The chat also logs whenever a student joins or leaves the chat, notifies others to join a Fighter match, and shows if a message has been deleted. Users can also hover over others' names and view their profiles. The teacher can remove permissions to talk in the chatroom or delete all messages through the Control Panel.
+The Chat feature allows students to interact with each other through messages. The chat also logs whenever a student joins or leaves the chat, notifies others to join a Fighter match, and shows if a message has been deleted. Users can also hover over others' names and view their profiles. The teacher can remove permissions to talk in the chatroom or delete all sent messages through the Control Panel.
 
 - Help! (/help)
 
-If students are having a problem with work, or they need assistance with something, they can write a response and submit it through the "Help" option. Once they have submitted their ticket, a sound will notify the teacher, and they can view the message through the Teacher Control Panel. This option can also be accessed through the Thumbspanel.
+If students are having a problem with work, or they need assistance with something, they can write a response to the teacher and submit it through the "Help" option. Once they have submitted their ticket, a sound will notify the teacher, and they can view the message through the Teacher Control Panel. This option can also be accessed through the Thumbspanel.
 
 - Request Bathroom Break (/break)
 
-If students need to take a break to go to the bathroom, they can select the "Request Bathroom Break" option and request one from the teacher. After the teacher accepts it, student will be excluded until their break is ended by them or the teacher. While the student is excluded, the student will not be able to participate in surveys or use other features. This option can also be accessed through the Thumbspanel.
+If students need to take a break to go to the bathroom, they can select the "Request Bathroom Break" option and request one from the teacher. After the teacher accepts it, students will be excluded until their break is ended by them or the teacher. While the student is excluded, the student will not be able to participate in surveys or use other features. This option can also be accessed through the Thumbspanel.
 
 - What Are We Doing? (/wawd)
 
-.
+Unavailable
 
 **Formbar:**
 - Background Music (/bgm) and Sound Effects (/sfx)
 
-The Background Music and Sound Effects page both share the same functions. Users can open the page and go through a list of music or sounds to play. The song or sound selected by a user will play once until it has ended. In the BGM page, you can see which song is being played or stop the current track from playing. Teachers can enable and disable permissions for both BGM and SFX use from the Control Panel at any time.
+The Background Music (BGM) and Sound Effects (SFX) page both share the same functions. Users can open the pages and go through a list of music or sounds to play. The song or sound selected by a user will play once until it has ended. In the BGM page, you can see which song is being played or stop the current track from playing. Teachers can enable or disable permissions for both BGM and SFX use from the Control Panel at any time.
 
 - Advanced Homepage (/advanced)
 
