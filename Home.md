@@ -66,11 +66,32 @@ Shows a virtual on-screen version of the LED light bar. Shows the Thumbspanel an
 
 - Teacher Controls (/controlpanel)
 
-.
+The Teacher Control Panel is used with multiple features on the Formbar, like Thumbspanel essays, help tickets, or bathroom passes. This section will highlight important features of the Control Panel and provide simple and easy to understand instructions on how to navigate and operate it.
+
+**_Users:_**
+
+The Users section of the panel shows everyone who has been registered onto the Formbar. Teachers are able to change the user's role (Teacher, Mod, Student, or Guest), remove the user from the Formbar, or ban them. Teachers can use filters to find help tickets, break requests, and poll responses, and can also filter users by the time joined, name, help ticket time, poll response, or permissions. All sorting options can be set to ascending or descending orders. Below the users is an option to restart a session. If you press the button below, you can remove all students and restart it.
+
+**_Interaction:_**
+
+The Interaction section of the panel allows Teachers to input a set number of students and select the Thumbspanel bar mode. The number of students can be set automatically or manually. The bar modes featured in this section are Poll, Progress, Countdown, and Playtime. The Poll mode can be changed to three separate modes (see above for more details). The Countdown option sets a timer to the Formbar. The Playtime mode allows the students to change the colors of the Formbar.
+_Progress has not been given a description, and Countdown is unavailable to use_
+
+**_Poll History:_**
+
+The Poll History section provides teachers with the polls students have submitted through the Thumbspanel. You can see the date and time of the submission and download it onto your desktop.
+
+**_Permissions:_**
+
+The Permissions section allows teachers to set who can use certain features on the Formbar. The available permissions that can be changed are for Chat, LED Bar, Music, Sounds, Games, and API.
+
+**_Configuration:_**
+
+The Configuration section provides teachers with extra options, like locking the Formbar, Blind Results, Showing Missing Votes, and clearing data. Locking the Formbar will remove access for all users exept for ones that are whitelisted. Blind Results hide Formbar submissions until they are shown. Showing Missing Votes will fill the bar with empty spaces. Once all users have submitted their option or essay, they bar will be filled completely. Clearing Data will permanently remove all chat messages, all game scores, or all user accounts.
 
 - User Accounts (/users)
 
-.
+User Accounts is similar to the Users section in the Control Panel, but you are able to change passwords and create new accounts.
 
 - Lesson (/lesson)
 
@@ -82,7 +103,7 @@ Unavailable
 
 - API Debug (/debug)
 
-.
+The API Debug page shows the code of a handfull of other pages in real time. A red bar extends across the screen which updates the code whenever it reaches the other side or the timer at the bottom right counts down to 0.
 
 ## Setup
 How to setup and run on windows-
