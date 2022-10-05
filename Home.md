@@ -86,6 +86,7 @@ Unavailable
 
 ## Setup
 How to setup and run on windows-
+
 start formbarSetup_windows.bat. 
 once completed run formbarStart_Windows.bat. copy the long string of random letters.
 close that file and go to formapp>key.py. right click and hit edit with notepad++
@@ -96,7 +97,8 @@ you have successfully started the formbar. now go to your localhost or type in t
 
 
 
-How to setup and run in Linux-
+How to setup and run on linux- 
+
 open the formbar folder in terminal.
 type into the terminal "sh formbarSetup_Linux.sh"
 let the file run its course. then type in the command "sh formbarStart_Linx.sh".
