@@ -126,11 +126,11 @@ How to setup and run on linux-
 open the formbar folder in terminal.
 type into the terminal "sh formbarSetup_Linux.sh"
 let the file run its course. then type in the command "sh formbarStart_Linx.sh".
-copy the long string of letters using CTRL + SHIFT + CTRL
+copy the long string of letters using CTRL + SHIFT + C
 next you go to formapp/key.py 
 in key.py, in line 5 remove the '' and paste in the long string of letters from earlier with CTRL + V
-save the file and go back to the formbar folder
-now type in "sh formbarStart_Linux.sh" 
+save the file and go back to formbar-main in your terminal.
+now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
 you have now successfully set up and run the formbar. 
 ## Usage
 
