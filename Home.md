@@ -45,7 +45,7 @@ The Background Music (BGM) and Sound Effects (SFX) page both share the same func
 
 - Advanced Homepage (/advanced)
 
-The Advanced Homepage is a compact version of the standard Formbar menu that includes all features. There are separate versions for students and teachers. The teacher version has access to features like SFX, BGM, and changing the text and color of the Virtual Bar. Students have access to Thumbs options, and the chat. Both have access to pinning the Virtual Bar on top of the page they are on. Both users can also navigate the homepage with multiple dropdown menus with other features like Help Tickets, Bathroom Pass and games. There is also a dropdown menu for teachers.
+The Advanced Homepage is a compact version of the standard Formbar menu that includes all features. There are separate versions for students and teachers. The teacher version has access to features like SFX, BGM, and changing the text and color of the Virtual Bar. Students have access to Thumbs options, and the chat. Both have access to pinning the Virtual Bar on top of the page they are on. Both users can also navigate the homepage with multiple dropdown menus that include other features like Help Tickets, Bathroom Pass and games. There is also a dropdown menu for teachers only. This can be set as a user's default homepage.
 
 - Quick Panel (/quickpanel)
 
@@ -53,17 +53,15 @@ The Quick Panel is a page where you can easily access the most-used features. Th
 
 - Set Default Homepage (/setdefault)
 
-Takes you to three different options for the default Formbar homepage. Users can set it as Standard, Advanced, or Quick Panel.
+This page takes you to three different options for the default Formbar homepage. Users can set it as Standard, Advanced, or Quick Panel.
 
 - VirtualBar (/virtualbar)
 
-Shows a virtual on-screen version of the LED light bar. Shows the Thumbspanel answers submitted by students.
+The Virtual Bar page shows a virtual on-screen version of the LED light bar. It matches the LED light bar set up to the Formbar and shows the same Thumbspanel answers submitted by students.
 
 **Games:**
 
-- 
-
-.
+The games section of the Formbar contains 11 different games for the students to play, like Tower Defense, 2048, Speed Typer, and Flashcards. This section also includes a leaderboard to see the top players of the classroom. Teachers can remove permissions to play games at any time.
 
 **Teacher:**
 
@@ -78,7 +76,7 @@ The Users section of the panel shows everyone who has been registered onto the F
 **_Interaction:_**
 
 The Interaction section of the panel allows Teachers to input a set number of students and select the Thumbspanel bar mode. The number of students can be set automatically or manually. The bar modes featured in this section are Poll, Progress, Countdown, and Playtime. The Poll mode can be changed to three separate modes (see above for more details). The Countdown option sets a timer to the Formbar. The Playtime mode allows the students to change the colors of the Formbar.
-_Progress has not been given a description, and Countdown is unavailable to use_
+_(Progress has not been given a description, and Countdown is unavailable to use)_
 
 **_Poll History:_**
 
@@ -102,7 +100,7 @@ Unavailable
 
 - Help Tickets (/needshelp)
 
-.
+Unavailable
 
 - API Debug (/debug)
 
