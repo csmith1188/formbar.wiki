@@ -125,7 +125,7 @@ How to setup and run on linux-
 
 open the formbar folder in terminal.
 type into the terminal "sh formbarSetup_Linux.sh"
-let the file run its course. then type in the command "sh formbarStart_Linx.sh".
+let the file run its course. then type in the command "sh formbarStart_Linux.sh".
 copy the long string of letters using CTRL + SHIFT + C
 next you go to formapp/key.py 
 in key.py, in line 5 remove the '' and paste in the long string of letters from earlier with CTRL + V
