@@ -106,7 +106,7 @@ Unavailable
 
 The API Debug page shows the code of a handfull of other pages in real time. A red bar extends across the screen which updates the code whenever it reaches the other side or the timer at the bottom right counts down to 0.
 
-## Setup
+## Setup Windows
 How to setup and run on windows-
 
 1. start formbarSetup_windows.bat. 
@@ -118,7 +118,7 @@ you have successfully started the formbar. now go to your localhost or type in t
 
 
 
-
+##Setup Linux
 How to setup and run on linux- 
 
 1.open the formbar folder in terminal.
