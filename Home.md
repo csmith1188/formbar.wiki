@@ -109,8 +109,8 @@ The API Debug page shows the code of a handfull of other pages in real time. A r
 ## Setup
 How to setup and run on windows-
 
-step 1- start formbarSetup_windows.bat. 
-step 2 once completed run formbarStart_Windows.bat. copy the long string of random letters using CTRL+SHIFT+C
+1. start formbarSetup_windows.bat. 
+2. once completed run formbarStart_Windows.bat. copy the long string of random letters using CTRL+SHIFT+C
 step 3 close that file and go to formapp>key.py. right click and hit edit with notepad++ or hit Edit
 step 4 in key = '', paste the string of random letters and hit CTRL+S. this saves the string of random letters as the key.
 step 5 now go back to formbarStart_Windows.bat and run
