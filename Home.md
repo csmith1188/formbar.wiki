@@ -111,9 +111,9 @@ How to setup and run on windows-
 
 1. start formbarSetup_windows.bat. 
 2. once completed run formbarStart_Windows.bat. copy the long string of random letters using CTRL+SHIFT+C
-step 3 close that file and go to formapp>key.py. right click and hit edit with notepad++ or hit Edit
-step 4 in key = '', paste the string of random letters and hit CTRL+S. this saves the string of random letters as the key.
-step 5 now go back to formbarStart_Windows.bat and run
+3. close that file and go to formapp>key.py. right click and hit edit with notepad++ or hit Edit
+4. in key = '', paste the string of random letters and hit CTRL+S. this saves the string of random letters as the key.
+5. now go back to formbarStart_Windows.bat and run
 you have successfully started the formbar. now go to your localhost or type in the ip
 
 
@@ -121,14 +121,14 @@ you have successfully started the formbar. now go to your localhost or type in t
 
 How to setup and run on linux- 
 
-step 1- open the formbar folder in terminal.
-step 2- type into the terminal "sh formbarSetup_Linux.sh"
-step 3- let the file run its course. then type in the command "sh formbarStart_Linux.sh".
-step 4 - copy the long string of letters using CTRL + SHIFT + C
-step 5- next you go to formapp/key.py 
-step 6- in key.py, go to line 5 and remove the '' to paste in the long string of letters from earlier with CTRL + V
-step 7- save the file and go back to formbar-main in your terminal.
-step 8- now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
+1.- open the formbar folder in terminal.
+2.- type into the terminal "sh formbarSetup_Linux.sh"
+3. let the file run its course. then type in the command "sh formbarStart_Linux.sh".
+4. - copy the long string of letters using CTRL + SHIFT + C
+5.- next you go to formapp/key.py 
+6.- in key.py, go to line 5 and remove the '' to paste in the long string of letters from earlier with CTRL + V
+7.- save the file and go back to formbar-main in your terminal.
+8.- now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
 you have now successfully set up and run the formbar. 
 ## Usage
 
