@@ -118,7 +118,7 @@ you have successfully started the formbar. now go to your localhost or type in t
 
 
 
-##Setup Linux
+##_Setup Linux_**
 How to setup and run on linux- 
 
 1.open the formbar folder in terminal.
