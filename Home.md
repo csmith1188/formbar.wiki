@@ -122,17 +122,25 @@ you have successfully started the formbar. now go to your localhost or type in t
 **_Linux_**
 How to setup and run on linux- 
 
-1. open the formbar folder in terminal.
-2. type into the terminal "sh formbarSetup_Linux.sh"
-3. let the file run its course. then type in the command "sh formbarStart_Linux.sh".
-4. copy the long string of letters using CTRL + SHIFT + C
-5. next you go to formapp/key.py 
-6. in key.py, go to line 5 and remove the '' to paste in the long string of letters from earlier with CTRL + V
-7. save the file and go back to formbar-main in your terminal.
-8. now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
+1. Open the formbar folder in terminal.
+2. Type into the terminal "sh formbarSetup_Linux.sh"
+3. Let the file run its course. then type in the command "sh formbarStart_Linux.sh".
+4. Copy the long string of letters using CTRL + SHIFT + C
+5. Next you go to formapp/key.py 
+6. In key.py, go to line 5 and remove the '' to paste in the long string of letters from earlier with CTRL + V
+7. Save the file and go back to formbar-main in your terminal.
+8. Now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
 you have now successfully set up and run the formbar. 
 
+**_Change IP_**
+
+
+
 ## Test Server Setup
+1. Assuming your PC is already functional, we will be using Ubuntu as the OS for this project
+2. 
+
+
 
 ## Usage
 
