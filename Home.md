@@ -132,13 +132,11 @@ How to setup and run on linux-
 8. Now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
 you have now successfully set up and run the formbar. 
 
-**_Change IP_**
+##Change Formbar IP
 
 
 
-## Test Server Setup
-1. Assuming your PC is already functional, we will be using Ubuntu as the OS for this project
-2. 
+
 
 
 
