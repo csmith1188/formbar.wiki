@@ -133,8 +133,18 @@ How to setup and run on linux-
 you have now successfully set up and run the formbar. 
 
 ##Change Formbar IP
+**_Windows_**
+1. Open command prompt and type in "ipconfig" and then hit ENTER
+2. Wherever it says IPv4 Address, copy the string of numbers that follow it using CTRL+C
+3. Next open the formbar folder and go to formbar>formapp . 
+4. Left click once on config.py and then right click on it, open with IDLE and select the drop menu
+5. At the bottom of the new box where it says ip = "127.0.0.1", delete the numbers and paste in the numbers you copied from earlier
+6. make sure the new number has the parenthesis around it. 
 
+EX: What line 22 should look like
+ip = "192.168.12.89"
 
+**_Linux_**
 
 
 
