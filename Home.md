@@ -153,3 +153,6 @@ ip = "192.168.12.89"
 ## Usage
 
 ## Development
+_**Using the Formbar with API**_
+
+The features that are found on the Formbar can be used directly in their own categories, but you can also use the API by typing in URLs into the search bar that runs the command. Each command works with the section it's located in, like the Thumbspanel or BGM/SFX. This section of the wiki will go over each API command and how it works.
