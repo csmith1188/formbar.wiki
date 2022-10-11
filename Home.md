@@ -131,6 +131,9 @@ How to setup and run on linux-
 7. save the file and go back to formbar-main in your terminal.
 8. now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
 you have now successfully set up and run the formbar. 
+
+## Test Server Setup
+
 ## Usage
 
 ## Development
