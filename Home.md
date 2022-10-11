@@ -132,7 +132,7 @@ How to setup and run on linux-
 8. Now type in "sh formbarStart_Linux.sh" It will take a moment but you will get a prompt saying it is running on "127.0.0.1"
 you have now successfully set up and run the formbar. 
 
-##Change Formbar IP
+## Change Formbar IP
 **_Windows_**
 1. Open command prompt and type in "ipconfig" and then hit ENTER
 2. Wherever it says IPv4 Address, copy the string of numbers that follow it using CTRL+C
