@@ -176,7 +176,7 @@ The title of the file is shown, and the paused value is set to true.
 
 - /api/ip
 
-.
+This shows the IP adress used to connect to the Formbar.
 
 - /api/me
 
@@ -202,7 +202,12 @@ This shows the mode that the Thumbspannel is set to (Thumbs, Letters, Essay).
 
 - /api/pix
 
-This page shows the colors of the Formbar in an RGB colored format (example: 255, 0, 255).
+This page shows the colors of the Formbar in an RGB colored format
+Examples (shortened versions):
+**{"pixels": "[(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]"}**
+The Formbar is white or has no color.
+**{"pixels": "[(64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64)]"}**
+The Formbar has a thumbs up or green color.
 
 - /api/quizname
 
