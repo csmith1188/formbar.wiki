@@ -145,7 +145,12 @@ EX: What line 22 should look like
 ip = "192.168.12.89"
 
 **_Linux_**
-
+1. Open your terminal with CTRL+ALT+T. 
+2. Type in "ifconfig" into the terminal(if net-tools is not installed, type in "sudo apt install net-tools". If it was already installed jump to setp 3)
+3. Type in password and hit ENTER. 
+4. inet 192.168.10.900. Your IP will not be the same as ours but highlight and hit CTRL+SHIFT+C to copy it. 
+5. Go back to your file explorer formbar>formapp>config.py. Open config.py
+6. Paste your ip into the quotations marks were "127.0.0.1" is and replace it with your IP with CTRL+V
 
 
 
