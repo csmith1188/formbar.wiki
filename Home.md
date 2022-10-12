@@ -180,11 +180,13 @@ The title of the file is shown, and the paused value is set to true.
 
 - /api/me
 
-This part of the API Debug page shows your user information, Thumbspannel selection, Essay submision, permissions, progress, 
+This section shows your user information, like Thumbspannel Selections, Essay Submissions and permissions. An example of the code is shown below.
+**{"name": "(Your Username)", "thumb": "", "letter": "", "essay": "", "perms": 0, "oldPerms": 3, "progress": [], "complete": false, "tttGames": [], "quizRes": [], "essayRes": "", "bot": false, "help": {"type": "", "time": null, "message": ""}, "excluded": false, "preferredHomepage": null}**
 
 - /api/mode
 
-.
+This shows the mode that the Thumbspannel is set to (Thumbs, Letters, Essay).
+**{"mode": "playtime"}**
 
 - /api/newpasswords
 
@@ -200,7 +202,7 @@ This part of the API Debug page shows your user information, Thumbspannel select
 
 - /api/pix
 
-.
+This page shows the colors of the Formbar in an RGB colored format (example: 255, 0, 255).
 
 - /api/quizname
 
