@@ -160,4 +160,52 @@ ip = "192.168.12.89"
 ## Development
 _**Using the Formbar with API**_
 
-The features that are found on the Formbar can be used directly in their own categories, but you can also use the API by typing in URLs into the search bar that runs the command. Each command works with the section it's located in, like the Thumbspanel or BGM/SFX. This section of the wiki will go over each API command and how it works.
+The features that are found on the Formbar can be used directly in their own categories, but you can also use the API by typing in URLs into the search bar that runs the command or using the API Debug page in the Teacher category. Each command works with the section it's located in, like the Thumbspanel or BGM/SFX. This section of the wiki will go over each API command and how it works.
+
+- /api/bgm
+
+This part of the API Debug page shows the code of the BGM player. The player should look like this upon opening it:
+**{"bgm": "", "paused": "False", "volume": "0.5"}**
+The code shows which song is selected, if it's playing, and the volume of it. If you selected a song, it should look like this:
+**{"bgm": "shrek", "paused": "True", "volume": "0.5"}**
+The title of the file is shown, and the paused value is set to true.
+
+- /api/fightermatches
+
+.
+
+- /api/ip
+
+.
+
+- /api/me
+
+This part of the API Debug page shows your user information, Thumbspannel selection, Essay submision, permissions, progress, 
+
+- /api/mode
+
+.
+
+- /api/newpasswords
+
+.
+
+- /api/permissions
+
+.
+
+- /api/phrase
+
+.
+
+- /api/pix
+
+.
+
+- /api/quizname
+
+.
+
+- /api/students
+
+.
