@@ -2,6 +2,27 @@
 Formbar is a classroom management tool that allows students rich and automated interaction. The core of the Formbar is access to a LED light bar or online virtual bar where information about the class can be displayed. This is normally the answer to a teacher prompt, be it Good/Bad/Neutral, one of four selections, or a short essay.
 
 ## Features
+
+**Login and Logout:**
+
+When logging in to the Formbar, the user will be sent to a screen with three different options. Log In, New Account, and Use as Guest.
+
+- Log In and Change Password
+
+This option shows two boxes to input you username and password to log into the Formbar. If you have forgotten your password, you can request a password change which can be seen and confirmed by a teacher in the Teacher Control Panel.
+
+- New Account
+
+Like the Log In page, the New Account page has two text boxes where you can input your username and password. After you have chosen them, you can click "Create Account" and be registered onto the Formbar.
+
+- Use as Guest
+
+Unlike normal users, guests do not require a password. All you need to do is enter a name and press the "Go" button underneath the text box to enter the Formbar as a guest account.
+
+- Log Out
+
+To log out of the Formbar, click the URL bar and type "/logout" in front of the IP address. You will be sent back to the Log In page once you have logged out.
+
 **Students:**
 - Thumbspanel (/tutd)
 
@@ -200,7 +221,11 @@ This shows the mode that the Thumbspannel is set to (Thumbs, Letters, Essay).
 
 - /api/newpasswords
 
-.
+This shows any new password requests that students have submitted. If there are no new requests, the curly braces containing them will be blank, but if there is a request that needs to be made, it will look like this:
+
+{"Username": "NewPassword"}
+
+The code contains the user who has requested the password change, and the new password that they want.
 
 - /api/permissions
 
@@ -231,3 +256,9 @@ The Formbar has a thumbs up or green color.
 - /api/students
 
 .
+
+- Note:
+
+If the teacher is not logged in, the code for all /api categories will read:
+
+**{"error": "You are not logged in."}**
