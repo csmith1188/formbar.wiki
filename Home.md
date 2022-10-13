@@ -165,14 +165,22 @@ The features that are found on the Formbar can be used directly in their own cat
 - /api/bgm
 
 This part of the API Debug page shows the code of the BGM player. The player should look like this upon opening it:
+
 **{"bgm": "", "paused": "False", "volume": "0.5"}**
+
 The code shows which song is selected, if it's playing, and the volume of it. If you selected a song, it should look like this:
+
 **{"bgm": "shrek", "paused": "True", "volume": "0.5"}**
+
 The title of the file is shown, and the paused value is set to true.
 
 - /api/fightermatches
 
-.
+When first opening this page, you will see two curly braces with nothing inside them ({}). Since nobody is participating in the Turn-Based Fighter game, it will be empty. Once someone has made a match, the code will change to this:
+
+**{"123456": {"creator": "Username", "public": "true"}}**
+
+The code includes the match code, the creator of the match, and shows if it is public or not, determined by "True" or "False".
 
 - /api/ip
 
@@ -181,11 +189,13 @@ This shows the IP adress used to connect to the Formbar.
 - /api/me
 
 This section shows your user information, like Thumbspannel Selections, Essay Submissions and permissions. An example of the code is shown below.
+
 **{"name": "(Your Username)", "thumb": "", "letter": "", "essay": "", "perms": 0, "oldPerms": 3, "progress": [], "complete": false, "tttGames": [], "quizRes": [], "essayRes": "", "bot": false, "help": {"type": "", "time": null, "message": ""}, "excluded": false, "preferredHomepage": null}**
 
 - /api/mode
 
 This shows the mode that the Thumbspannel is set to (Thumbs, Letters, Essay).
+
 **{"mode": "playtime"}**
 
 - /api/newpasswords
@@ -204,14 +214,19 @@ This shows the mode that the Thumbspannel is set to (Thumbs, Letters, Essay).
 
 This page shows the colors of the Formbar in an RGB colored format
 Examples (shortened versions):
+
 **{"pixels": "[(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]"}**
+
 The Formbar is white or has no color.
+
 **{"pixels": "[(64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64)]"}**
+
 The Formbar has a thumbs up or green color.
 
 - /api/quizname
 
 .
+
 
 - /api/students
 
