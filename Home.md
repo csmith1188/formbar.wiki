@@ -223,21 +223,15 @@ This shows the mode that the Thumbspannel is set to (Thumbs, Letters, Essay).
 
 This shows any new password requests that students have submitted. If there are no new requests, the curly braces containing them will be blank, but if there is a request that needs to be made, it will look like this:
 
-{"Username": "NewPassword"}
+**{"Username": "NewPassword"}**
 
 The code contains the user who has requested the password change, and the new password that they want.
 
 - /api/permissions
 
-.
+Shows the total number of users with certain permissions.
 
-{"admin": 0, "users": 1, "api": 3, "sfx": 0, "bgm": 0, "say": 2, "bar": 2, "games": 2, "teacher": 0, "mod": 1, "student": 2, "anyone": 3, "banned": 4}
-
-- /api/phrase
-
-.
-
-{"phrase": "123.4.5.6"}
+**{"admin": 0, "users": 1, "api": 3, "sfx": 0, "bgm": 0, "say": 2, "bar": 2, "games": 2, "teacher": 0, "mod": 1, "student": 2, "anyone": 3, "banned": 4}**
 
 - /api/pix
 
@@ -252,11 +246,6 @@ The Formbar is white or has no color.
 **{"pixels": "[(64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64)]"}**
 
 The Formbar has a thumbs up or green color.
-
-- /api/quizname
-
-.
-
 
 - /api/students
 
