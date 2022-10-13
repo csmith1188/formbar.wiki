@@ -231,13 +231,18 @@ The code contains the user who has requested the password change, and the new pa
 
 .
 
+{"admin": 0, "users": 1, "api": 3, "sfx": 0, "bgm": 0, "say": 2, "bar": 2, "games": 2, "teacher": 0, "mod": 1, "student": 2, "anyone": 3, "banned": 4}
+
 - /api/phrase
 
 .
 
+{"phrase": "123.4.5.6"}
+
 - /api/pix
 
-This page shows the colors of the Formbar in an RGB colored format
+This page shows the colors of the Formbar in an RGB colored format.
+
 Examples (shortened versions):
 
 **{"pixels": "[(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]"}**
@@ -255,7 +260,10 @@ The Formbar has a thumbs up or green color.
 
 - /api/students
 
-.
+This part of the API Debug page shows a user's information, like the name, IP address, Thumbspanel choice, essay submission, permissions, and others.
+And example of the code is shown below:
+
+**{"123.4.5.6": {"name": "Username", "thumb": "", "letter": "", "essay": "", "perms": 0, "oldPerms": 3, "progress": [], "complete": false, "tttGames": [], "quizRes": [], "essayRes": "", "bot": false, "help": {"type": "", "time": null, "message": ""}, "excluded": false, "preferredHomepage": "standard", "sid": "ABCDE12345FGHIJ67890"}}**
 
 - Note:
 
