@@ -194,6 +194,8 @@ To clone the Formbar, go to the repository and click on the green "Code" button,
 
 - Setting Up and Testing the Formbar
 
+Instructions on how to set up the Formbar for Windows and Linux are shown above.
+
 .
 
 _**Using the Formbar with API**_
