@@ -179,9 +179,26 @@ ip = "192.168.12.89"
 ## Usage
 
 ## Development
+
+_**How to fork and clone the Formbar**_
+
+This section of the wiki will show how to fork, clone, set up, and test the Formbar code. With this, students can learn how to develop the Formbar without any extra help from the teacher.
+
+- Forking
+
+To start, students will need to Fork the Formbar code from the original Repository. Do do this, open the repository and click on the Fork button. After clicking the button, create a name for the fork, add a description for it (optional), and choose if you would like to copy the main branch only, then select "Create Fork".
+
+- Cloning
+
+To clone the Formbar, go to the repository and click on the green "Code" button, and then select "Open with Github Desktop". Once it has opened, choose the local path where it will be cloned in (desktop, folders, downloads), and press the blue "Clone" button. The Formbar clone will be stored and accessed wherever you put it.
+
+- Setting Up and Testing the Formbar
+
+.
+
 _**Using the Formbar with API**_
 
-The features that are found on the Formbar can be used directly in their own categories, but you can also use the API by typing in URLs into the search bar that runs the command or using the API Debug page in the Teacher category. Each command works with the section it's located in, like the Thumbspanel or BGM/SFX. This section of the wiki will go over each API command and how it works.
+The features that are found on the Formbar can be used directly in their own categories, but you can also use the API by typing in URLs into the search bar that runs the command or view the API Debug page in the Teacher category. Each command works with the section it's located in, like the Thumbspanel or BGM/SFX. This section of the wiki will go over each API command and how it works.
 
 - /api/bgm
 
