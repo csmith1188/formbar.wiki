@@ -76,7 +76,7 @@ Unavailable
 
 **Formbar:**
 
-![Screenshot 2022-10-18 142331](https://user-images.githubusercontent.com/90394864/196513415-279cba79-7f4e-44b2-9107-470cb27ed8ab.png)
+![Screenshot 2022-10-18 142510](https://user-images.githubusercontent.com/90394864/196515507-e135fcaf-dd51-4634-8832-34be92d578b8.png)
 
 - Background Music (/bgm) and Sound Effects (/sfx)
 
