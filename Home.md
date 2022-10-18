@@ -28,6 +28,9 @@ Unlike normal users, guests do not require a password. All you need to do is ent
 To log out of the Formbar, click the URL bar and type "/logout" in front of the IP address. You will be sent back to the Log In page once you have logged out.
 
 **Students:**
+
+![Screenshot 2022-10-18 142331](https://user-images.githubusercontent.com/90394864/196513190-dc34587b-fdc5-47f7-9663-840b946ba4df.png)
+
 - Thumbspanel (/tutd)
 
 ![Screenshot 2022-10-18 140927](https://user-images.githubusercontent.com/90394864/196511179-d2b2a2db-3120-4618-928e-56116466ded1.png)
@@ -72,6 +75,9 @@ If students need to take a break to go to the bathroom, they can select the "Req
 Unavailable
 
 **Formbar:**
+
+![Screenshot 2022-10-18 142331](https://user-images.githubusercontent.com/90394864/196513415-279cba79-7f4e-44b2-9107-470cb27ed8ab.png)
+
 - Background Music (/bgm) and Sound Effects (/sfx)
 
 The Background Music (BGM) and Sound Effects (SFX) page both share the same functions. Users can open the pages and go through a list of music or sounds to play. The song or sound selected by a user will play once until it has ended. In the BGM page, you can see which song is being played or stop the current track from playing. Teachers can enable or disable permissions for both BGM and SFX use from the Control Panel at any time.
@@ -94,9 +100,13 @@ The Virtual Bar page shows a virtual on-screen version of the LED light bar. It 
 
 **Games:**
 
+![Screenshot 2022-10-18 142842](https://user-images.githubusercontent.com/90394864/196514090-32776429-dd40-4efd-af61-4eb3443fd8c9.png)
+
 The games section of the Formbar contains 11 different games for the students to play, like Tower Defense, 2048, Speed Typer, and Flashcards. This section also includes a leaderboard to see the top players of the classroom. Teachers can remove permissions to play games at any time.
 
 **Teacher:**
+
+![Screenshot 2022-10-18 142916](https://user-images.githubusercontent.com/90394864/196514289-eaf94d38-e08c-4bca-8c03-801eb787b6fd.png)
 
 - Teacher Controls (/controlpanel)
 
