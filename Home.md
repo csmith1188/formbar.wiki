@@ -5,6 +5,8 @@ Formbar is a classroom management tool that allows students rich and automated i
 
 **Login and Logout:**
 
+![formbar login](https://user-images.githubusercontent.com/90394864/196506164-d0ea3f6a-5f1b-4f81-9d82-78f19d6505d1.png)
+
 When logging in to the Formbar, the user will be sent to a screen with three different options. Log In, New Account, and Use as Guest.
 
 - Log In and Change Password
@@ -16,6 +18,8 @@ This option shows two boxes to input you username and password to log into the F
 Like the Log In page, the New Account page has two text boxes where you can input your username and password. After you have chosen them, you can click "Create Account" and be registered onto the Formbar.
 
 - Use as Guest
+
+![Screenshot 2022-10-18 134829](https://user-images.githubusercontent.com/90394864/196506352-53275a6c-2250-4605-b99b-665c623cfba0.png)
 
 Unlike normal users, guests do not require a password. All you need to do is enter a name and press the "Go" button underneath the text box to enter the Formbar as a guest account.
 
