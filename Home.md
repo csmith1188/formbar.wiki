@@ -114,22 +114,32 @@ The Teacher Control Panel is used with multiple features on the Formbar, like Th
 
 **_Users:_**
 
+![Screenshot 2022-10-18 143149](https://user-images.githubusercontent.com/90394864/196514748-0f3e3712-fdd4-4337-ae5e-85d859330042.png)
+
 The Users section of the panel shows everyone who has been registered onto the Formbar. Teachers are able to change the user's role (Teacher, Mod, Student, or Guest), remove the user from the Formbar, or ban them. Teachers can use filters to find help tickets, break requests, and poll responses, and can also filter users by the time joined, name, help ticket time, poll response, or permissions. All sorting options can be set to ascending or descending orders. Below the users is an option to restart a session. If you press the button below, you can remove all students and restart it.
 
 **_Interaction:_**
+
+![Screenshot 2022-10-18 143241](https://user-images.githubusercontent.com/90394864/196514923-579bcf8c-f7b5-48fa-93d5-410f5fa647a1.png)
 
 The Interaction section of the panel allows Teachers to input a set number of students and select the Thumbspanel bar mode. The number of students can be set automatically or manually. The bar modes featured in this section are Poll, Progress, Countdown, and Playtime. The Poll mode can be changed to three separate modes (see above for more details). The Countdown option sets a timer to the Formbar. The Playtime mode allows the students to change the colors of the Formbar.
 _(Progress has not been given a description, and Countdown is unavailable to use)_
 
 **_Poll History:_**
 
+![Screenshot 2022-10-18 143318](https://user-images.githubusercontent.com/90394864/196515022-10def57a-e01a-474d-96b5-3b8bee4329ba.png)
+
 The Poll History section provides teachers with the polls students have submitted through the Thumbspanel. You can see the date and time of the submission and download it onto your desktop.
 
 **_Permissions:_**
 
+![Screenshot 2022-10-18 143345](https://user-images.githubusercontent.com/90394864/196515109-2cf3c83d-4699-4a1b-8c02-abe7cbbbe564.png)
+
 The Permissions section allows teachers to set who can use certain features on the Formbar. The available permissions that can be changed are for Chat, LED Bar, Music, Sounds, Games, and API.
 
 **_Configuration:_**
+
+![Screenshot 2022-10-18 143412](https://user-images.githubusercontent.com/90394864/196515197-c188eddd-8a68-4018-b88c-18b0ab595687.png)
 
 The Configuration section provides teachers with extra options, like locking the Formbar, Blind Results, Showing Missing Votes, and clearing data. Locking the Formbar will remove access for all users exept for ones that are whitelisted. Blind Results hide Formbar submissions until they are shown. Showing Missing Votes will fill the bar with empty spaces. Once all users have submitted their option or essay, they bar will be filled completely. Clearing Data will permanently remove all chat messages, all game scores, or all user accounts.
 
