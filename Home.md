@@ -30,19 +30,27 @@ To log out of the Formbar, click the URL bar and type "/logout" in front of the 
 **Students:**
 - Thumbspanel (/tutd)
 
+![Screenshot 2022-10-18 140927](https://user-images.githubusercontent.com/90394864/196511179-d2b2a2db-3120-4618-928e-56116466ded1.png)
+
 The Thumbspanel, as stated above, accesses a LED light bar or online virtual bar to display a set of multiple selections. Depending of which mode the teacher sets the Thumbspanel to, the students can submit three different types of responses.
 
 **_Thumbs:_**
+
+![Screenshot 2022-10-18 1409272](https://user-images.githubusercontent.com/90394864/196511200-a46e262b-9035-46b5-8f89-53798ddf60d7.png)
 
 The Thumbs option gives students three different responses to the teacher's question, Up, Down and Wiggle. Students are able to change or remove their choice at any time.
 _(This option only works if Thumbs mode is selected in the Teacher Control Panel.)_
 
 **_Letters:_**
 
+![Screenshot 2022-10-18 140927 - Copy3](https://user-images.githubusercontent.com/90394864/196511216-12517824-ee67-446c-b234-ca5be0fff874.png)
+
 Similar to Thumbs, students can submit up to four different responses to a teacher's question using different letters, A, B, C and D. The different colors are represented by their respective colors in order, red, blue, yellow and green.
 _(This option only works if Letters mode is selected in the Teacher Control Panel.)_
 
 _**Essay:**_
+
+![Screenshot 2022-10-18 140927 - Copy4](https://user-images.githubusercontent.com/90394864/196511246-bfc47177-e77a-4afa-a03a-9c84a7e70065.png)
 
 Using the Thumbspanel, students can submit a written respose to the teacher in a small textbox. After submitting, the teacher can view the responses made by students in the Teacher Control Panel.
 _(This option only works if Essay mode is selected in the Teacher Control Panel.)_
@@ -51,11 +59,11 @@ _(This option only works if Essay mode is selected in the Teacher Control Panel.
 
 The Chat feature allows students to interact with each other through messages. The chat also logs whenever a student joins or leaves the chat, notifies others to join a Fighter match, and shows if a message has been deleted. Users can also hover over others' names and view their profiles. The teacher can remove permissions to talk in the chatroom or delete all sent messages through the Control Panel.
 
-- Help! (/help)
+- Help! and Request Bathroom Break (/help and /break)
+
+![Screenshot 2022-10-18 140927 - Copy](https://user-images.githubusercontent.com/90394864/196511404-b385d819-685e-428d-a199-3ad1eb7419f8.png)
 
 If students are having a problem with work, or they need assistance with something, they can write a response to the teacher and submit it through the "Help" option. Once they have submitted their ticket, a sound will notify the teacher, and they can view the message through the Teacher Control Panel. This option can also be accessed through the Thumbspanel.
-
-- Request Bathroom Break (/break)
 
 If students need to take a break to go to the bathroom, they can select the "Request Bathroom Break" option and request one from the teacher. After the teacher accepts it, students will be excluded until their break is ended by them or the teacher. While the student is excluded, the student will not be able to participate in surveys or use other features. This option can also be accessed through the Thumbspanel.
 
