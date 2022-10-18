@@ -5,8 +5,6 @@ Formbar is a classroom management tool that allows students rich and automated i
 
 **Login and Logout:**
 
-![Screenshot 2022-10-18 134047](https://user-images.githubusercontent.com/90394864/196505205-1e748efa-6c36-4c8a-a965-44db35a74a43.png)
-
 When logging in to the Formbar, the user will be sent to a screen with three different options. Log In, New Account, and Use as Guest.
 
 - Log In and Change Password
