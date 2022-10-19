@@ -298,17 +298,17 @@ This page shows the colors of the Formbar in an RGB colored format.
 
 Examples (shortened versions):
 
-**{"pixels": "[(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]"}**
+**{"pixels": "[(64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64)]"}**
 
 ![Screenshot 2022-10-19 092432](https://user-images.githubusercontent.com/90394864/196703677-d71c6779-977b-4752-b2f8-cb97e8909fb3.png)
 
-The Formbar is white or has no color.
+The Formbar is blank.
 
-**{"pixels": "[(64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64)]"}**
+**{"pixels"[(255, 0, 255), [0, 0, 0], [0, 1, 0], [0, 2, 0], [0, 3, 0], [0, 4, 0], [0, 5, 0], [0, 5, 0], [0, 6, 0]"}**
 
 ![Screenshot 2022-10-19 092925](https://user-images.githubusercontent.com/90394864/196705038-7d5248c8-b353-49bb-9991-c53a99de85d0.png)
 
-The Formbar has a thumbs up or green color.
+The Formbar has a thumbs up/letter D or green color.
 
 - /api/students
 
