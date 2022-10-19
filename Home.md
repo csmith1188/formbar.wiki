@@ -84,17 +84,25 @@ The Background Music (BGM) and Sound Effects (SFX) page both share the same func
 
 - Advanced Homepage (/advanced)
 
+![Screenshot 2022-10-19 091923](https://user-images.githubusercontent.com/90394864/196702543-34acd51c-5a2d-4eb7-82d2-2e06b8c90066.png)
+
 The Advanced Homepage is a compact version of the standard Formbar menu that includes all features. There are separate versions for students and teachers. The teacher version has access to features like SFX, BGM, and changing the text and color of the Virtual Bar. Students have access to Thumbs options, and the chat. Both have access to pinning the Virtual Bar on top of the page they are on. Both users can also navigate the homepage with multiple dropdown menus that include other features like Help Tickets, Bathroom Pass and games. There is also a dropdown menu for teachers only. This can be set as a user's default homepage.
 
 - Quick Panel (/quickpanel)
+
+![Screenshot 2022-10-19 092143](https://user-images.githubusercontent.com/90394864/196702786-c7c89944-a1dd-42bb-8c5b-71603fe7c962.png)
 
 The Quick Panel is a page where you can easily access the most-used features. There are separate versions for students and teachers. The teacher version shows small lists of Thumbspanel modes, help tickets, and users. The student version shows the Thumbspanel poll mode and its options, along with the help and bathroom requests. Both versions also have access to the chat. This can be set as a user's default homepage.
 
 - Set Default Homepage (/setdefault)
 
+![Screenshot 2022-10-19 092234](https://user-images.githubusercontent.com/90394864/196703007-f6e7fdde-3df3-4caf-830c-fcd231c53c9e.png)
+
 This page takes you to three different options for the default Formbar homepage. Users can set it as Standard, Advanced, or Quick Panel.
 
 - VirtualBar (/virtualbar)
+
+![Screenshot 2022-10-19 092432](https://user-images.githubusercontent.com/90394864/196703528-96dea5f4-c1e5-4614-9177-fdb977b34c06.png)
 
 The Virtual Bar page shows a virtual on-screen version of the LED light bar. It matches the LED light bar set up to the Formbar and shows the same Thumbspanel answers submitted by students.
 
@@ -292,9 +300,13 @@ Examples (shortened versions):
 
 **{"pixels": "[(0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0), (0, 0, 0)]"}**
 
+![Screenshot 2022-10-19 092432](https://user-images.githubusercontent.com/90394864/196703677-d71c6779-977b-4752-b2f8-cb97e8909fb3.png)
+
 The Formbar is white or has no color.
 
 **{"pixels": "[(64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64), (64, 64, 64)]"}**
+
+![Screenshot 2022-10-19 092925](https://user-images.githubusercontent.com/90394864/196705038-7d5248c8-b353-49bb-9991-c53a99de85d0.png)
 
 The Formbar has a thumbs up or green color.
 
