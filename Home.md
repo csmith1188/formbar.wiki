@@ -321,4 +321,4 @@ And example of the code is shown below:
 
 If the teacher is not logged in, the code for all /api categories will read:
 
-**{"error": "You are not logged in."}**
+![Screenshot 2022-10-19 094410](https://user-images.githubusercontent.com/90394864/196708543-7789c139-055f-42fe-a774-63d4d35560d0.png)
