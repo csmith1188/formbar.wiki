@@ -228,9 +228,15 @@ This section of the wiki will show how to fork, clone, set up, and test the Form
 
 To start, students will need to Fork the Formbar code from the original Repository. Do do this, open the repository and click on the Fork button. After clicking the button, create a name for the fork, add a description for it (optional), and choose if you would like to copy the main branch only, then select "Create Fork".
 
+![Screenshot 2022-10-20 142308](https://user-images.githubusercontent.com/90394864/197028064-d0ebb3eb-76ad-432e-b0f5-62f5aa262df6.png)
+
 - Cloning
 
 To clone the Formbar, go to the repository and click on the green "Code" button, and then select "Open with Github Desktop". Once it has opened, choose the local path where it will be cloned in (desktop, folders, downloads), and press the blue "Clone" button. The Formbar clone will be stored and accessed wherever you put it.
+
+![Screenshot 2022-10-20 142436](https://user-images.githubusercontent.com/90394864/197028304-342cb1d4-4c30-49e3-be76-67cf9abc2fd9.png)
+
+![Screenshot 2022-10-20 142454](https://user-images.githubusercontent.com/90394864/197028322-0685d3cf-0205-41bd-91ce-d09a863d7bc8.png)
 
 - Setting Up and Testing the Formbar
 
