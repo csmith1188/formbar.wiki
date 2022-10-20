@@ -149,7 +149,7 @@ The Permissions section allows teachers to set who can use certain features on t
 
 ![Screenshot 2022-10-18 143412](https://user-images.githubusercontent.com/90394864/196515197-c188eddd-8a68-4018-b88c-18b0ab595687.png)
 
-The Configuration section provides teachers with extra options, like locking the Formbar, Blind Results, Showing Missing Votes, and clearing data. Locking the Formbar will remove access for all users exept for ones that are whitelisted. Blind Results hide Formbar submissions until they are shown. Showing Missing Votes will fill the bar with empty spaces. Once all users have submitted their option or essay, they bar will be filled completely. Clearing Data will permanently remove all chat messages, all game scores, or all user accounts.
+The Configuration section provides teachers with extra options, like locking the Formbar, Blind Results, Showing Missing Votes, and clearing data. Locking the Formbar will remove access for all users exept for ones that are whitelisted. Blind Results hide Formbar submissions until they are shown. Showing Missing Votes will fill the bar with empty spaces. Once all users have submitted their option or essay, the bar will be filled completely. Clearing Data will permanently remove all chat messages, all game scores, or all user accounts.
 
 - User Accounts (/users)
 
