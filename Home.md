@@ -173,12 +173,16 @@ How to setup and run on windows-
 
 1. start formbarSetup_windows.bat. 
 2. once completed run formbarStart_Windows.bat. copy the long string of random letters using CTRL+SHIFT+C
+
 3. close that file and go to formapp>key.py. right click and hit edit with notepad++ or hit Edit
+![Screenshot 2022-10-25 100648](https://user-images.githubusercontent.com/90394741/197800889-b6f2cbcc-b9ba-482c-99d2-5290450c245d.png)
 4. in key = '', paste the string of random letters and hit CTRL+S. this saves the string of random letters as the key.
-5. now go back to formbarStart_Windows.bat and run
-you have successfully started the formbar. now go to your localhost or type in the ip
-
-
+You have successfully set up the formbar.
+1. run formbarStart_Windows.bat again
+2. Wait to hear a sound play, letting you know it is working
+3. Open your localhost and create an account (any name and password works) for a teacher account
+4. Using a separate computer or raspberry pi, enter the main computer's IP address and make an account for a student account
+For Pi: Recommended to use an app like VNC in order to use one K&M for both the main computer and the pi without swapping constantly
 
 **_Linux_**
 How to setup and run on linux- 
