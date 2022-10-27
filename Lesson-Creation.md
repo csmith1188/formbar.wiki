@@ -1,3 +1,5 @@
+This is the lesson creation tab. It will be updated later, this is just the basics and the more advanced will be added later.
+
 # Lessons
 Lessons are what you will use to teach each and every student in your class. You will utilize your controls, the lightbar, and more in each lesson. Creating a lesson is simple and easy.
 
